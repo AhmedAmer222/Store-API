@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../StoreBusiness/StoreBusiness.csproj" Id="2ecea2ab-0d61-4311-a6d3-d0430655e5cd" />
+  <Project Path="../StoreDataAccess/StoreDataAccess.csproj" />
+  <Project Path="StoreAPI.csproj" />
+</Solution>
